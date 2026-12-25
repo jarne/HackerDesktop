@@ -33,7 +33,7 @@
         "cssnano": "^10.0.0",
         "parcel": "^2.10",
         "postcss": "^8.4",
-        "sass": "^1.69",
+        "sass": "^2.0.0",
         "winbox": "^0.2.82"
     },
     "devDependencies": {
